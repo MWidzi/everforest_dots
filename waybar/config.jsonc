@@ -20,7 +20,7 @@
     "group/Util": {
         "orientation": "horizontal",
         "modules": [
-            "pulseaudio",
+            "pulseaudio"
         ]
     },
     "group/Workspaces": {
@@ -28,13 +28,13 @@
         "modules": [
             "custom/sep",
             "niri/workspaces",
-            "hyprland/workspaces",
+            "hyprland/workspaces"
         ]
     },
     "group/Clock": {
         "orientation": "horizontal",
         "modules": [
-            "clock",
+            "clock"
         ]
     },
     "group/Info": {
@@ -44,7 +44,7 @@
             "custom/sep",
             "memory",
             "custom/sep",
-            "temperature",
+            "temperature"
         ]
     },
     "group/Sys": {
@@ -55,7 +55,7 @@
             "niri/window",
             "custom/sep",
             "network",
-            "custom/sep",
+            "custom/sep"
         ]
     },
     //separator
@@ -72,7 +72,7 @@
     "hyprland/workspaces": {
         "format": "{icon}",
         "all-outputs": true,
-        "active-only": false,
+        "active-only": false
     },
     "niri/window": {
         "format": "{app_id}"
@@ -90,7 +90,7 @@
         "tooltip": false
     },
     "memory": {
-        "format": "<span color=\"#A7C080\"></span>   {}%"
+        "format": "<span color=\"#A7C080\"></span>  {}%"
     },
     "temperature": {
         "critical-threshold": 80,
@@ -116,7 +116,7 @@
     "network": {
         "format-wifi": "{icon}  {ipaddr}",
         "format-ethernet": "<span color=\"#A7C080\">󰈀</span>  {ipaddr}",
-        "format-disconnected": "<span color=\"#A7C080\"></span> ",
+        "format-disconnected": "<span color=\"#A7C080\"> </span>",
         "on-click": "nm-connection-editor",
         "format-icons": [
             "<span color=\"#E67E80\">󰤯</span>",
@@ -124,6 +124,23 @@
             "<span color=\"#DBBC7F\">󰤢</span>",
             "<span color=\"#A7C080\">󰤥</span>",
             "<span color=\"#A7C080\">󰤨</span>"
+        ]
+    },
+    "battery": {
+        "states": {
+            "warning": 30,
+            "critical": 15
+        },
+        "format": "{icon}  {capacity}%",
+        "format-full": "{icon}  {capacity}%",
+        "format-charging": "󰂄  {capacity}%",
+        "format-plugged": "  {capacity}%",
+        "format-icons": [
+            "<span color=\"#E67E80\"></span>",
+            "<span color=\"#E69875\"></span>",
+            "<span color=\"#DBBC7F\"></span>",
+            "<span color=\"#A7C080\"></span>",
+            "<span color=\"#A7C080\"></span>"
         ]
     },
     "pulseaudio": {

@@ -2,5 +2,13 @@
     "include": [
         "~/.config/waybar/config-hyprland.jsonc"
     ],
-    "output": "eDP-1"
+    "output": "eDP-1",
+    "group/Util": {
+        "orientation": "horizontal",
+        "modules": [
+            "battery",
+            "custom/sep",
+            "pulseaudio",
+        ]
+    },
 }
